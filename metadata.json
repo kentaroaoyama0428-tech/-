@@ -1,0 +1,5 @@
+{
+  "name": "助成金チャットボット",
+  "description": "An AI-powered chatbot that answers questions based on the content of an uploaded PDF document, using the Gemini API.",
+  "requestFramePermissions": []
+}
